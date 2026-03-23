@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Georgia, serif">
+  <defs>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8e0d4"/>
+      <stop offset="100%" stop-color="#d4cabc"/>
+    </linearGradient>
+    <linearGradient id="printerBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a2a2a"/>
+      <stop offset="100%" stop-color="#1a1a1a"/>
+    </linearGradient>
+    <linearGradient id="printerTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3a3a"/>
+      <stop offset="100%" stop-color="#2a2a2a"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="120%">
+      <feDropShadow dx="2" dy="4" stdDeviation="6" flood-opacity="0.15"/>
+    </filter>
+    <filter id="stampShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="1" dy="2" stdDeviation="3" flood-opacity="0.2"/>
+    </filter>
+    <pattern id="crosshatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#f0ebe3" stroke-width="1" opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#f5f0e8"/>
+  <rect width="1200" height="630" fill="url(#crosshatch)"/>
+
+  <!-- Desk surface -->
+  <rect x="0" y="420" width="1200" height="210" fill="url(#desk)"/>
+  <line x1="0" y1="420" x2="1200" y2="420" stroke="#c4b8a8" stroke-width="2"/>
+
+  <!-- 3D Printer -->
+  <g filter="url(#shadow)" transform="translate(180, 120)">
+    <!-- Printer frame / gantry uprights -->
+    <rect x="40" y="60" width="22" height="260" rx="3" fill="#333"/>
+    <rect x="338" y="60" width="22" height="260" rx="3" fill="#333"/>
+
+    <!-- Top bar -->
+    <rect x="30" y="48" width="340" height="28" rx="5" fill="url(#printerTop)"/>
+
+    <!-- Print head carriage -->
+    <rect x="140" y="80" width="120" height="30" rx="4" fill="#444"/>
+    <rect x="185" y="108" width="30" height="22" rx="2" fill="#e85d04"/>
+    <!-- Nozzle -->
+    <rect x="196" y="128" width="8" height="10" fill="#888"/>
+
+    <!-- Print bed -->
+    <rect x="60" y="280" width="280" height="18" rx="3" fill="#555"/>
+    <!-- Heated bed indicator -->
+    <rect x="80" y="282" width="240" height="14" rx="2" fill="#444"/>
+
+    <!-- Printed object on bed: a cute little vase -->
+    <path d="M175,280 L175,250 Q175,230 185,225 L185,225 Q200,218 215,225 L215,225 Q225,230 225,250 L225,280 Z" fill="#7cb342" opacity="0.85"/>
+    <ellipse cx="200" cy="225" rx="22" ry="6" fill="#689f38" opacity="0.6"/>
+
+    <!-- Base / electronics box -->
+    <rect x="30" y="298" width="340" height="50" rx="6" fill="url(#printerBody)"/>
+    <!-- LCD screen -->
+    <rect x="140" y="308" width="80" height="28" rx="3" fill="#1a3a1a"/>
+    <text x="180" y="327" text-anchor="middle" font-family="monospace" font-size="10" fill="#33ff33">READY</text>
+    <!-- Knob -->
+    <circle cx="260" cy="322" r="10" fill="#555" stroke="#666" stroke-width="1"/>
+    <circle cx="260" cy="322" r="3" fill="#777"/>
+
+    <!-- Filament spool on side -->
+    <g transform="translate(370, 100)">
+      <ellipse cx="30" cy="60" rx="30" ry="45" fill="none" stroke="#e85d04" stroke-width="6" opacity="0.7"/>
+      <ellipse cx="30" cy="60" rx="12" ry="18" fill="none" stroke="#e85d04" stroke-width="3" opacity="0.5"/>
+      <circle cx="30" cy="60" r="5" fill="#555"/>
+    </g>
+    <!-- Filament line from spool to head -->
+    <path d="M400,160 Q350,100 240,90 L210,108" fill="none" stroke="#e85d04" stroke-width="2" opacity="0.6"/>
+  </g>
+
+  <!-- DOJ APPROVED stamp - crossed out -->
+  <g filter="url(#stampShadow)" transform="translate(750, 140) rotate(-12)">
+    <!-- Stamp border -->
+    <rect x="0" y="0" width="320" height="200" rx="12" fill="none" stroke="#8b0000" stroke-width="5" opacity="0.85"/>
+    <rect x="8" y="8" width="304" height="184" rx="8" fill="none" stroke="#8b0000" stroke-width="2" opacity="0.5"/>
+
+    <!-- Stars -->
+    <text x="160" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#8b0000" opacity="0.8" letter-spacing="8">&#9733; &#9733; &#9733; &#9733; &#9733;</text>
+
+    <!-- DOJ text -->
+    <text x="160" y="95" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="48" font-weight="900" fill="#8b0000" opacity="0.85">DOJ</text>
+
+    <!-- APPROVED text -->
+    <text x="160" y="145" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="38" font-weight="900" fill="#8b0000" opacity="0.85">APPROVED</text>
+
+    <!-- Small text -->
+    <text x="160" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#8b0000" opacity="0.6">CALIFORNIA DEPT. OF JUSTICE</text>
+
+    <!-- Big X crossing it out -->
+    <line x1="15" y1="15" x2="305" y2="185" stroke="#cc0000" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+    <line x1="305" y1="15" x2="15" y2="185" stroke="#cc0000" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- Small prints scattered on desk -->
+  <g opacity="0.4">
+    <!-- A tiny benchy-like shape -->
+    <path d="M100,460 L100,445 L120,440 L130,445 L130,460 Z" fill="#5c9" stroke="#4a8" stroke-width="1"/>
+    <!-- A small cube -->
+    <rect x="920" y="450" width="20" height="20" fill="#e85d04" opacity="0.5" transform="rotate(15, 930, 460)"/>
+  </g>
+
+  <!-- Caption bar -->
+  <rect x="0" y="560" width="1200" height="70" fill="#1a1a1a" opacity="0.9"/>
+  <text x="600" y="602" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#ccc" font-style="italic">
+    Artist's impression: a state-approved printer politely refusing to become a defense contractor.
+  </text>
+</svg>

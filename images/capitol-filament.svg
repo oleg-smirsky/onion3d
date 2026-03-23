@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Georgia, serif">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9daea"/>
+      <stop offset="100%" stop-color="#e8dfd2"/>
+    </linearGradient>
+    <linearGradient id="building" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0ebe3"/>
+      <stop offset="100%" stop-color="#ddd5c8"/>
+    </linearGradient>
+    <linearGradient id="dome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8e0d4"/>
+      <stop offset="100%" stop-color="#d8cfc0"/>
+    </linearGradient>
+    <linearGradient id="filamentGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff6b00"/>
+      <stop offset="50%" stop-color="#e85d04"/>
+      <stop offset="100%" stop-color="#cc4e00"/>
+    </linearGradient>
+    <filter id="bldgShadow" x="-5%" y="-5%" width="115%" height="120%">
+      <feDropShadow dx="3" dy="5" stdDeviation="8" flood-opacity="0.12"/>
+    </filter>
+    <filter id="spoolShadow" x="-10%" y="-5%" width="125%" height="115%">
+      <feDropShadow dx="2" dy="3" stdDeviation="5" flood-opacity="0.2"/>
+    </filter>
+    <clipPath id="sceneClip">
+      <rect x="0" y="0" width="1200" height="560"/>
+    </clipPath>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1200" height="630" fill="url(#sky)"/>
+
+  <g clip-path="url(#sceneClip)">
+    <!-- Ground -->
+    <rect x="0" y="400" width="1200" height="160" fill="#c8be9f"/>
+    <rect x="0" y="400" width="1200" height="4" fill="#b8ae8f" opacity="0.5"/>
+
+    <!-- Capitol building -->
+    <g filter="url(#bldgShadow)" transform="translate(200, 0)">
+      <!-- Main building body -->
+      <rect x="100" y="310" width="600" height="100" rx="0" fill="url(#building)" stroke="#c4b8a8" stroke-width="1"/>
+
+      <!-- Steps -->
+      <rect x="70" y="400" width="660" height="16" fill="#ddd5c8"/>
+      <rect x="90" y="388" width="620" height="16" fill="#e0d8cc"/>
+
+      <!-- Columns -->
+      <g fill="#e8e0d4" stroke="#c8bfb0" stroke-width="1">
+        <rect x="150" y="250" width="24" height="140" rx="3"/>
+        <rect x="220" y="250" width="24" height="140" rx="3"/>
+        <rect x="290" y="250" width="24" height="140" rx="3"/>
+        <rect x="360" y="250" width="24" height="140" rx="3"/>
+        <rect x="430" y="250" width="24" height="140" rx="3"/>
+        <rect x="500" y="250" width="24" height="140" rx="3"/>
+        <rect x="570" y="250" width="24" height="140" rx="3"/>
+        <rect x="640" y="250" width="24" height="140" rx="3"/>
+      </g>
+
+      <!-- Pediment / triangle -->
+      <polygon points="120,255 400,155 680,255" fill="url(#building)" stroke="#c4b8a8" stroke-width="1"/>
+      <!-- Pediment base line -->
+      <line x1="120" y1="255" x2="680" y2="255" stroke="#c4b8a8" stroke-width="2"/>
+
+      <!-- Dome base -->
+      <rect x="310" y="120" width="180" height="40" rx="4" fill="url(#dome)" stroke="#c4b8a8" stroke-width="1"/>
+
+      <!-- Dome -->
+      <ellipse cx="400" cy="120" rx="80" ry="60" fill="url(#dome)" stroke="#c4b8a8" stroke-width="1"/>
+
+      <!-- Dome lantern -->
+      <rect x="380" y="55" width="40" height="30" rx="3" fill="#e0d8cc" stroke="#c4b8a8" stroke-width="1"/>
+
+      <!-- Dome top / cupola -->
+      <ellipse cx="400" cy="55" rx="22" ry="16" fill="#ddd5c8" stroke="#c4b8a8" stroke-width="1"/>
+
+      <!-- Tiny flag/finial -->
+      <line x1="400" y1="40" x2="400" y2="18" stroke="#888" stroke-width="2"/>
+      <circle cx="400" cy="16" r="4" fill="#b8860b"/>
+
+      <!-- Windows on main body -->
+      <g fill="#8899aa" opacity="0.4">
+        <rect x="160" y="330" width="30" height="50" rx="2"/>
+        <rect x="230" y="330" width="30" height="50" rx="2"/>
+        <rect x="340" y="330" width="30" height="50" rx="2"/>
+        <rect x="430" y="330" width="30" height="50" rx="2"/>
+        <rect x="540" y="330" width="30" height="50" rx="2"/>
+        <rect x="610" y="330" width="30" height="50" rx="2"/>
+      </g>
+    </g>
+
+    <!-- Giant filament spool looming over capitol -->
+    <g filter="url(#spoolShadow)" transform="translate(820, 100)">
+      <!-- Spool flanges -->
+      <ellipse cx="150" cy="180" rx="140" ry="180" fill="#444" opacity="0.15"/>
+      <ellipse cx="150" cy="180" rx="130" ry="170" fill="none" stroke="#555" stroke-width="3" opacity="0.3"/>
+
+      <!-- Filament wound on spool -->
+      <ellipse cx="150" cy="180" rx="110" ry="145" fill="url(#filamentGrad)" opacity="0.8"/>
+      <ellipse cx="150" cy="180" rx="90" ry="120" fill="url(#filamentGrad)" opacity="0.6"/>
+      <ellipse cx="150" cy="180" rx="70" ry="95" fill="url(#filamentGrad)" opacity="0.4"/>
+
+      <!-- Inner hub -->
+      <ellipse cx="150" cy="180" rx="40" ry="55" fill="#555" opacity="0.6"/>
+      <ellipse cx="150" cy="180" rx="25" ry="35" fill="#444"/>
+      <ellipse cx="150" cy="180" rx="10" ry="14" fill="#333"/>
+
+      <!-- Highlight reflection -->
+      <ellipse cx="120" cy="130" rx="30" ry="50" fill="white" opacity="0.1"/>
+    </g>
+
+    <!-- Filament trailing from spool wrapping around dome -->
+    <path d="M860,260 Q750,220 680,180 Q620,150 600,155 Q560,165 580,200 Q610,250 650,230"
+          fill="none" stroke="#e85d04" stroke-width="4" opacity="0.7" stroke-linecap="round"/>
+    <path d="M650,230 Q680,215 660,195 Q640,180 610,190"
+          fill="none" stroke="#e85d04" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+
+    <!-- Some loose filament on ground -->
+    <path d="M500,420 Q550,430 620,415 Q700,400 780,425 Q830,440 860,420"
+          fill="none" stroke="#e85d04" stroke-width="3" opacity="0.35" stroke-linecap="round"/>
+  </g>
+
+  <!-- Caption bar -->
+  <rect x="0" y="560" width="1200" height="70" fill="#1a1a1a" opacity="0.9"/>
+  <text x="600" y="602" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#ccc" font-style="italic">
+    Lawmakers clarify bill is only meant to stop printers from making 'vaguely aerospace-adjacent' objects.
+  </text>
+</svg>
